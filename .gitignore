@@ -1,0 +1,29 @@
+# Python & Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# IDE & Editor files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+
+# Runtime outputs & Logs
+*.log
+*.out
+recordings/
+output/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
